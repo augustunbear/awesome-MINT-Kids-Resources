@@ -61,6 +61,7 @@
 
 ## Mathematics
 - [MathSprout](https://apps.microsoft.com/detail/9p98k8h1m52d?hl=en-US) - Paid Windows app for offline arithmetic practice in grades 1–4, with hints, answer explanations and printable worksheets.
+- [Play Color by Number (K-5 Math)](https://playcolorbynumber.com/math-color-by-number) - Free, ad-free browser math color-by-number puzzles and printable PDF arithmetic worksheets for K–5 learners; zero sign-up.
 
 ## Science and Astronomy
 - [Physics Explorer](https://apps.microsoft.com/detail/9nclldcrlpfs?hl=en-US) - Paid Windows app with offline interactive physics experiments, guided investigations and explained questions; educational models, not a precision engineering instrument.

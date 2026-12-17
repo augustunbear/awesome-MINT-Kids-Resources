@@ -79,6 +79,7 @@ Explore science, technology, engineering and math (STEM, known as MINT in German
 
 - [MathSprout](https://apps.microsoft.com/detail/9p98k8h1m52d?hl=en-US) — Paid Windows app for offline arithmetic practice in grades 1–4, with hints, worked answers and printable worksheets.
 - [Play Color by Number](https://playcolorbynumber.com/math-color-by-number) — Solve arithmetic problems to color pictures online or print PDF worksheets. Free for kindergarten through grade 5, with no ads or sign-up.
+- [Worksheets101 Math Practice Maker](https://worksheets101.com/worksheet-generator/math) — Free browser-based K-5 math worksheet generator for addition, subtraction, multiplication, and division with instant answer keys and US Letter or A4 PDF export.
 
 ## Science and astronomy
 

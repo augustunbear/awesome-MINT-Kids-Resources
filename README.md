@@ -79,6 +79,7 @@ Explore science, technology, engineering and math (STEM, known as MINT in German
 
 - [MathSprout](https://apps.microsoft.com/detail/9p98k8h1m52d?hl=en-US) — Paid Windows app for offline arithmetic practice in grades 1–4, with hints, worked answers and printable worksheets.
 - [Play Color by Number](https://playcolorbynumber.com/math-color-by-number) — Solve arithmetic problems to color pictures online or print PDF worksheets. Free for kindergarten through grade 5, with no ads or sign-up.
+- [How common is your birthday?](https://sternzeichenrechner.de/daten/geburtstage-deutschland) - Look up how often a birthday occurs among births in Germany from 2014 to 2025 and compare it with the daily average, with a CSV file for your own charts. In German, free, no sign-up.
 
 ## Science and astronomy
 

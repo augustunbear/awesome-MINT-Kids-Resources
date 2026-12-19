@@ -91,6 +91,7 @@ Explore science, technology, engineering and math (STEM, known as MINT in German
 - [Scivra](https://www.scivra.com/) — Run free interactive 3D experiments in physics, chemistry and biology in the browser for grades 9–12.
 - [carboncarbon.bond](https://carboncarbon.bond/) — Explore organic chemistry from carbon atoms to biomolecules with 3D models and short quizzes. Free, no sign-up.
 - [Monohybrid Cross Calculator](https://crosscalc.com/monohybrid-cross-calculator/) — Enter two parental genotypes to see a 2×2 Punnett square and genotype and phenotype ratios for one gene. Free for secondary students, no sign-up.
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) — Build railway bridges and test them with trains to see which parts bend or break under load. Free browser game with 60 levels, a level editor and a daily challenge. No sign-up.
 
 ## More resources
 

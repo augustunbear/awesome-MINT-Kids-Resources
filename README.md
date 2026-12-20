@@ -51,6 +51,7 @@ Explore science, technology, engineering and math (STEM, known as MINT in German
 - [MakeCode for micro:bit](https://makecode.microbit.org/) — Try out buttons and LED patterns in the simulator before transferring code to a micro:bit.
 - [Adafruit Learning System](https://learn.adafruit.com/) — Follow illustrated electronics guides with parts lists and sample code.
 - [imagiEdu](https://imagilabs.com/pages/teachers) — Teach Python by programming colorful pixel designs for the imagiCharm.
+- [One Loose Leg](https://www.blackravenai.com/apps/circuit-quest/breadboard-basics/one-loose-leg/) — Pick a hole for a resistor on a virtual breadboard, then move the endpoint across the gap and try again. Ages 13+.
 
 ### Python
 

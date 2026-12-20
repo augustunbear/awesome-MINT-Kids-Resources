@@ -65,6 +65,10 @@ Explore science, technology, engineering and math (STEM, known as MINT in German
 - [Free3D](https://free3d.com/) — Browse downloadable 3D models and check each license before reuse.
 - [Blender](https://www.blender.org/) — Model objects, animate characters and render scenes with free, open-source software.
 
+### Drawing
+
+- [DrawMini](https://drawmini.com) — Draw with a Paint 11 style layout in the browser on Mac, Chromebook and Linux, no account needed.
+
 ### Web design
 
 - [Straw.Page](https://straw.page/free-website-builder-for-kids) — Arrange text and images visually to build a first webpage without coding.

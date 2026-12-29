@@ -29,6 +29,8 @@ Explorez les sciences, la technologie, l’ingénierie et les mathématiques (ST
 
 - [GEARS Bot](https://gears.aposteriori.com.sg/) — Testez les déplacements et les capteurs d’un robot dans un simulateur 3D.
 - [OpenBot](https://github.com/isl-org/OpenBot/tree/master) — Construisez un robot à roues piloté par un smartphone.
+- [itwalks](https://abdumutalipabay0.github.io/itwalks/lab.html) — Modifiez les moteurs, le poids ou la longueur des jambes d’un robot 3D et observez s’il tient debout, fléchit ou marche. Gratuit dans le navigateur, sans inscription.
+- [BrickBot Study Archive](https://sivochka.com/lego-catalog/en/) — Parcourez par thème 582 guides de construction LEGO Education WeDo 2.0. Les PDF proviennent de tiers. Accès gratuit sans inscription.
 
 ### Drones
 
@@ -51,6 +53,7 @@ Explorez les sciences, la technologie, l’ingénierie et les mathématiques (ST
 - [MakeCode for micro:bit](https://makecode.microbit.org/) — Testez les boutons et les motifs lumineux dans le simulateur avant de transférer le code sur la micro:bit.
 - [Adafruit Learning System](https://learn.adafruit.com/) — Suivez des tutoriels d’électronique illustrés avec listes de composants et exemples de code.
 - [imagiEdu](https://imagilabs.com/pages/teachers) — Enseignez Python en programmant des motifs colorés pour l’imagiCharm.
+- [One Loose Leg](https://www.blackravenai.com/apps/circuit-quest/breadboard-basics/one-loose-leg/) — Choisissez un trou pour la patte d’une résistance sur une plaque d’essai virtuelle, puis déplacez le point d’arrivée de l’autre côté de la rainure et réessayez. Dès 13 ans.
 
 ### Python
 
@@ -65,6 +68,10 @@ Explorez les sciences, la technologie, l’ingénierie et les mathématiques (ST
 - [Free3D](https://free3d.com/) — Parcourez des modèles 3D à télécharger et vérifiez leur licence avant de les réutiliser.
 - [Blender](https://www.blender.org/) — Modélisez des objets, animez des personnages et réalisez des rendus avec un logiciel libre.
 
+### Dessin
+
+- [DrawMini](https://drawmini.com) — Dessinez dans le navigateur sur Mac, Chromebook ou Linux avec une interface proche de Paint sous Windows 11. Aucun compte requis.
+
 ### Création de sites web
 
 - [Straw.Page](https://straw.page/free-website-builder-for-kids) — Disposez textes et images pour créer une première page sans programmer.
@@ -77,8 +84,10 @@ Explorez les sciences, la technologie, l’ingénierie et les mathématiques (ST
 
 ## Mathématiques
 
+- [Free Graph Paper](https://freegraphpaper.org/) — Réglez le quadrillage, le format et la couleur des lignes, puis imprimez le PDF à taille réelle. Gratuit sans inscription, avec publicité.
 - [MathSprout](https://apps.microsoft.com/detail/9p98k8h1m52d?hl=en-US) — Application Windows payante pour travailler le calcul hors ligne de la 1re à la 4e année, avec indices, corrigés et fiches à imprimer.
 - [Play Color by Number](https://playcolorbynumber.com/math-color-by-number) — Résolvez des calculs pour colorier en ligne ou imprimez les fiches PDF. De la maternelle à la 5e année, sans frais, publicité ni inscription.
+- [Worksheets101 Math Practice Maker](https://worksheets101.com/worksheet-generator/math) — Créez gratuitement des fiches corrigées sur les quatre opérations, de la maternelle à la 5e année. Export PDF en A4 ou au format lettre américain.
 
 ## Sciences et astronomie
 
@@ -89,6 +98,7 @@ Explorez les sciences, la technologie, l’ingénierie et les mathématiques (ST
 - [Scivra](https://www.scivra.com/) — Réalisez gratuitement des expériences interactives en 3D de physique, chimie et biologie dans le navigateur, de la 9e à la 12e année.
 - [carboncarbon.bond](https://carboncarbon.bond/) — Découvrez la chimie organique de l’atome de carbone aux biomolécules avec des modèles 3D et des quiz. Gratuit, sans inscription.
 - [Monohybrid Cross Calculator](https://crosscalc.com/monohybrid-cross-calculator/) — Entrez les génotypes des parents pour obtenir un échiquier de Punnett 2×2 et les proportions de génotypes et de phénotypes pour un gène. Niveau secondaire, gratuit sans inscription.
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) — Construisez des ponts ferroviaires et faites passer des trains pour voir où ils plient ou cassent. Jeu gratuit en ligne avec 60 niveaux, un éditeur et un défi quotidien, sans inscription.
 
 ## Autres ressources
 

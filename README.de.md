@@ -29,6 +29,8 @@ Mit Projekten, Spielen und Workshops Mathematik, Informatik, Naturwissenschaften
 
 - [GEARS Bot](https://gears.aposteriori.com.sg/) — Fahrbefehle und Sensorprogramme im 3D-Simulator testen.
 - [OpenBot](https://github.com/isl-org/OpenBot/tree/master) — Einen Roboter auf Rädern mit einem Smartphone als Bordcomputer bauen.
+- [itwalks](https://abdumutalipabay0.github.io/itwalks/lab.html) — Motoren, Gewicht oder Beinlänge eines 3D-Roboters verändern und beobachten, ob er steht, einknickt oder läuft. Kostenlos im Browser ohne Anmeldung.
+- [BrickBot Study Archive](https://sivochka.com/lego-catalog/en/) — 582 Bauanleitungen für LEGO Education WeDo 2.0 nach Themen durchsuchen. Kostenlos ohne Anmeldung. Die PDFs stammen von Drittanbietern.
 
 ### Drohnen
 
@@ -51,6 +53,7 @@ Mit Projekten, Spielen und Workshops Mathematik, Informatik, Naturwissenschaften
 - [MakeCode for micro:bit](https://makecode.microbit.org/) — Tasten und LED-Muster im Simulator testen und den Code auf den micro:bit übertragen.
 - [Adafruit Learning System](https://learn.adafruit.com/) — Elektronikprojekte mit Bildern, Teilelisten und Beispielcode nachbauen.
 - [imagiEdu](https://imagilabs.com/pages/teachers) — Python anhand bunter Pixelmuster für den imagiCharm vermitteln.
+- [One Loose Leg](https://www.blackravenai.com/apps/circuit-quest/breadboard-basics/one-loose-leg/) — Auf einem virtuellen Steckbrett ein Loch für das Widerstandsbein wählen und die Aufgabe mit dem Endpunkt auf der anderen Seite der Mittelrinne wiederholen. Ab 13 Jahren.
 
 ### Python
 
@@ -65,6 +68,10 @@ Mit Projekten, Spielen und Workshops Mathematik, Informatik, Naturwissenschaften
 - [Free3D](https://free3d.com/) — 3D-Modelle zum Download finden und vor der Nutzung die jeweilige Lizenz prüfen.
 - [Blender](https://www.blender.org/) — Mit freier Software Objekte modellieren, Figuren animieren und Szenen rendern.
 
+### Zeichnen
+
+- [DrawMini](https://drawmini.com) — Auf Mac, Chromebook und Linux direkt im Browser zeichnen. Die Oberfläche ähnelt Paint unter Windows 11. Kein Konto nötig.
+
 ### Webdesign
 
 - [Straw.Page](https://straw.page/free-website-builder-for-kids) — Texte und Bilder ohne Programmierung auf der ersten eigenen Webseite anordnen.
@@ -77,8 +84,10 @@ Mit Projekten, Spielen und Workshops Mathematik, Informatik, Naturwissenschaften
 
 ## Mathematik
 
+- [Free Graph Paper](https://freegraphpaper.org/) — Raster, Papierformat und Linienfarbe anpassen und maßstabsgetreues Karopapier als PDF drucken. Kostenlos ohne Anmeldung, mit Werbung.
 - [MathSprout](https://apps.microsoft.com/detail/9p98k8h1m52d?hl=en-US) — Kostenpflichtige Windows-App zum Offline-Rechnen in Klasse 1–4 mit Tipps, Lösungswegen und Arbeitsblättern zum Ausdrucken.
 - [Play Color by Number](https://playcolorbynumber.com/math-color-by-number) — Rechenbilder online ausmalen oder als PDF drucken. Vom Kindergarten bis Klasse 5, kostenlos und ohne Werbung oder Anmeldung.
+- [Worksheets101 Math Practice Maker](https://worksheets101.com/worksheet-generator/math) — Kostenlos Arbeitsblätter zu den vier Grundrechenarten mit Lösungen erstellen und als PDF in A4 oder US Letter speichern. Vom Kindergarten bis Klasse 5.
 
 ## Naturwissenschaften und Astronomie
 
@@ -89,6 +98,7 @@ Mit Projekten, Spielen und Workshops Mathematik, Informatik, Naturwissenschaften
 - [Scivra](https://www.scivra.com/) — Kostenlose interaktive 3D-Experimente für Physik, Chemie und Biologie im Browser für Klasse 9–12.
 - [carboncarbon.bond](https://carboncarbon.bond/) — Mit 3D-Modellen und kurzen Tests vom Kohlenstoffatom bis zum Biomolekül in die organische Chemie einsteigen. Kostenlos ohne Anmeldung.
 - [Monohybrid Cross Calculator](https://crosscalc.com/monohybrid-cross-calculator/) — Zwei elterliche Genotypen eingeben und im 2×2-Kreuzungsschema die Genotyp- und Phänotypverhältnisse für ein Gen ablesen. Für die Sekundarstufe, kostenlos ohne Anmeldung.
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) — Eisenbahnbrücken bauen und mit Zügen testen, wo sie sich biegen oder brechen. Kostenloses Browserspiel mit 60 Leveln, Editor und täglicher Herausforderung, ohne Anmeldung.
 
 ## Weitere Angebote
 

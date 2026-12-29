@@ -30,6 +30,7 @@ Explore science, technology, engineering and math (STEM, known as MINT in German
 - [GEARS Bot](https://gears.aposteriori.com.sg/) — Test robot movement and sensor code in a 3D simulator.
 - [OpenBot](https://github.com/isl-org/OpenBot/tree/master) — Build a wheeled robot that uses a smartphone as its computer.
 - [itwalks robot calculator](https://abdumutalipabay0.github.io/itwalks/lab.html) — Change the motors, the weight or the legs of a walking 3D robot and see whether it stands, sinks or walks. Free in the browser, no sign-up.
+- [BrickBot Study Archive](https://sivochka.com/lego-catalog/en/) — Browse 582 PDF building guides for LEGO Education WeDo 2.0 robots by theme. Free, no sign-up; the PDFs are third-party.
 
 ### Drones
 

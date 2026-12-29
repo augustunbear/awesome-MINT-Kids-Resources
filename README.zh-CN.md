@@ -29,6 +29,8 @@
 
 - [GEARS Bot](https://gears.aposteriori.com.sg/) — 在 3D 模拟器中测试机器人的运动和传感器程序。
 - [OpenBot](https://github.com/isl-org/OpenBot/tree/master) — 用智能手机作为主控，搭建轮式机器人。
+- [itwalks](https://abdumutalipabay0.github.io/itwalks/lab.html) — 调整 3D 机器人的电机、重量或腿长，观察它能否站稳、是否下蹲或迈步。浏览器中免费使用，无需注册。
+- [BrickBot Study Archive](https://sivochka.com/lego-catalog/en/) — 按主题浏览 582 份乐高教育 WeDo 2.0 搭建指南。免费，无需注册，PDF 由第三方提供。
 
 ### 无人机
 
@@ -51,6 +53,7 @@
 - [MakeCode for micro:bit](https://makecode.microbit.org/) — 先在模拟器中测试按键和 LED 图案，再把程序传到 micro:bit。
 - [Adafruit Learning System](https://learn.adafruit.com/) — 参考附有零件清单和示例代码的图文教程制作电子作品。
 - [imagiEdu](https://imagilabs.com/pages/teachers) — 用 Python 为 imagiCharm 设计彩色像素图案，开展编程教学。
+- [One Loose Leg](https://www.blackravenai.com/apps/circuit-quest/breadboard-basics/one-loose-leg/) — 在虚拟面包板上为电阻引脚选择插孔，再把终点移到中央凹槽另一侧，看看答案如何变化。适合 13 岁及以上。
 
 ### Python
 
@@ -65,6 +68,10 @@
 - [Free3D](https://free3d.com/) — 浏览可下载的 3D 模型，使用前查看各自的授权条款。
 - [Blender](https://www.blender.org/) — 用免费开源软件建模、制作角色动画和渲染场景。
 
+### 绘画
+
+- [DrawMini](https://drawmini.com) — 在 Mac、Chromebook 或 Linux 的浏览器中，用类似 Windows 11 画图的界面绘画，无需账号。
+
 ### 网页设计
 
 - [Straw.Page](https://straw.page/free-website-builder-for-kids) — 拖放文字和图片，无需编程即可制作第一个网页。
@@ -77,8 +84,10 @@
 
 ## 数学
 
+- [Free Graph Paper](https://freegraphpaper.org/) — 自定义网格大小、纸张规格和线条颜色，下载可按原比例打印的方格纸 PDF。免费，无需注册，含广告。
 - [MathSprout](https://apps.microsoft.com/detail/9p98k8h1m52d?hl=en-US) — 适合一至四年级的付费 Windows 应用，支持离线算术练习，提供提示、答案解析和可打印的练习单。
 - [Play Color by Number](https://playcolorbynumber.com/math-color-by-number) — 从幼儿园到五年级，可在线算题涂色或打印 PDF 练习单。免费、无广告，无需注册。
+- [Worksheets101 Math Practice Maker](https://worksheets101.com/worksheet-generator/math) — 为幼儿园至五年级学生免费生成四则运算练习和答案，支持导出 A4 或美式信纸大小的 PDF。
 
 ## 科学与天文
 
@@ -89,6 +98,7 @@
 - [Scivra](https://www.scivra.com/) — 适合九至十二年级，可在浏览器中免费进行物理、化学和生物 3D 互动实验。
 - [carboncarbon.bond](https://carboncarbon.bond/) — 从碳原子到生物分子，用 3D 模型和小测验学习有机化学。免费，无需注册。
 - [Monohybrid Cross Calculator](https://crosscalc.com/monohybrid-cross-calculator/) — 输入双亲的基因型，查看单基因杂交的 2×2 遗传方格及基因型和表现型比例。适合中学生，免费，无需注册。
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) — 搭建铁路桥，让列车通过，观察哪些部位会弯曲或断裂。免费网页游戏，含 60 关、关卡编辑器和每日挑战，无需注册。
 
 ## 更多资源
 

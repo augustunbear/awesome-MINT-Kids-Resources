@@ -65,6 +65,7 @@ Explore science, technology, engineering and math (STEM, known as MINT in German
 ### 3D modeling
 
 - [Tinkercad](https://www.tinkercad.com/) — Combine simple shapes in the browser to design a first 3D model.
+- [3D Club Studio](https://sivochka.com/3d-club-studio/en/) — Make block-style reliefs, simple mechanisms and optical illusions in the browser and export them as STL. Free, no sign-up.
 - [Free3D](https://free3d.com/) — Browse downloadable 3D models and check each license before reuse.
 - [Blender](https://www.blender.org/) — Model objects, animate characters and render scenes with free, open-source software.
 
